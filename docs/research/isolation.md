@@ -1,6 +1,6 @@
 # Isolation: a "PC inside the PC" for the TV experience
 
-Research date: 2026-12-05. Scope: how far sofa can isolate the TV experience (display, input, audio, focus, GPU, DRM, process/session) from the desktop on the same machine, on Windows first and Linux later. Reference machine: Windows 11, one NVIDIA RTX 4070 Ti SUPER, no integrated GPU, TV on HDMI plus at least one desktop monitor.
+Research date: 2026-12-05. Scope: how far sofa can isolate the TV experience (display, input, audio, focus, GPU, DRM, process/session) from the desktop on the same machine, on Windows first and Linux later. Reference setup: Windows 11, a single discrete NVIDIA GPU, no integrated GPU, TV on HDMI plus at least one desktop monitor.
 
 Convention: in each section, **Verified** lists facts backed by the linked source; **Inference** lists conclusions drawn from those facts that have not been tested or found stated anywhere.
 

@@ -222,7 +222,7 @@ Verified:
 
 ### 5.4 Who owns the arrows during playback
 
-Netflix and Disney+ bind Left/Right to ±10 s and Up/Down to volume (section 4.2). There are two generic options, and the owner should choose:
+Netflix and Disney+ bind Left/Right to ±10 s and Up/Down to volume (section 4.2). There are two generic options; the spike tests both and settles it:
 
 - **A. Page owns the arrows while the video plays and controls are hidden.** Left/Right seek through the site's own handlers. OK or Down reveals the controls and switches to engine navigation among them. This is closest to how TV apps behave.
 - **B. Engine owns the arrows.** Any arrow reveals the controls and moves among them, and seeking happens through the progress slider (role `slider`, `valuetext` from AX).
